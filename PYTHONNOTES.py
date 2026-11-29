@@ -275,8 +275,33 @@ TYPES
 * 3.Logical NOT
 
 
+# 4.Bitwise Operators.
+* These are mainly used to perform binary operations on the bits of numbers.
+* 1.Bitwise AND (&)
+* 2.Bitwise OR (|)
+* 3.Bitwise NOT (~)
+* 4.Bitwise XOR (^)
+* 5.Bitwise Leftshift (<<)
+* 6.Bitwise Rightshift (>>)
 
+# 5.Assignment Operators.
+* These are used to assign a value to a variable.
+* It supports only Arithmetic & Bitwise Operators.
+*# Arithmetic Operator. 
+* a=a+b --> a+=b
+* a=a-b --> a-=b
+* a=a*b --> a*=b
+* a=a/b --> a/=b
+* a=a//b --> a//=b
+* a=a%b --> a%=b
+* a=a**b --> a**=b
 
+*# Bitwise Operator.
+* a=a&b --> a&=b
+* a=a|b --> a|=b
+* a=a^b --> a^=b
+* a=a<<b --> a<<=b
+* a=a>>b --> a>>=b
 
 
 
