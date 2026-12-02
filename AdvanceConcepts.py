@@ -525,10 +525,6 @@ a.withdraw()
 '''
 
 
-#-----------------FILE HANDLING--------
-
-f= open ('file1.txt','w')
-f.write('hello everyone/n')
 
 
 
